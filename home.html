@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<head>
+    <title>My Best Games</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+
+<body>
+    <main>
+        <div class="container">
+            <img src="images/setup.jpg"  style="width:100%;">
+            <div class="centered"><h4>My ultimate destination for the latest games, updates,and amazing gaming experience</h4></div>
+            <div class="top-centered"><h1>GAMING WORLD</h1></div>
+          </div>
+        <section id="games">
+
+
+            <h1>My Games:</h1>
+            <div class="cards-container" id="cards-container"></div>
+            
+            <script>
+              const container = document.getElementById("cards-container");
+            
+              fetch("games.json")
+                .then(res => res.json())
+                .then(games => {
+                  Object.entries(games).forEach(([id, game]) => {
+                    container.innerHTML += `
+                      <div class="card">
+                        <img src="${game.image}" alt="${game.title}" class="card-img">
+            
+                        <h2>${game.title}</h2>
+                        <p>${game.tagline}</p>
+            
+                        <a href="game.html?id=${id}" class="read-more">
+                          Read More →
+                        </a>
+                      </div>
+                    `;
+                  });
+                })
+                .catch(err => console.error("Could not load games.json:", err));
+            </script>
+    </section>
+
+    <section id="favorite-game">
+
+            </div>
+        </section>
+
+        <section id="favorite-game">
+            <h2>My Fav Game</h2>
+
+            <img src="images/rocket 2.jpg"alt="Rocket League"class="card-img">
+
+            <p>
+                I love Rocket League because it's fast, fun, and
+                always exciting. The mix of skill, teamwork, and
+                cool cars makes every match different. It's a game
+                that never gets boring!
+            </p>
+
+            <a href="https://www.rocketleague.com/" target="_blank"
+               rel="noopener noreferrer">
+                Ofiicial Rocket League Page
+            </a>
+        </section>
+
+        <section id="free-time">
+            <h2>Me in Free Time</h2>
+            <p>
+                I love gaming and enjoy playing different games
+                in my free time.
+            </p>
+        </section>
+
+        <h3>Made by:</h3>
+        <h2>Adam Karim</h2>
+
+        <div class="icons">
+            <p>Follow us on</p>
+            <a href="https://www.instagram.com/tananyadamel/" target="_blank">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+            <a href="https://www.youtube.com/@Adam__edits312" target="_blank">
+                <i class="fa-brands fa-youtube"></i>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61590054610730" target="_blank">
+                <i class="fa-brands fa-facebook"></i>
+            </a>            
+        </div>
+ 
+    </main>
+</body>
+</html>

@@ -1,0 +1,166 @@
+{
+  "minecraft": {
+    "title": "Minecraft",
+    "tagline": "Build your own world!",
+    "category": "Adventure",
+    "description": "Minecraft is a sandbox game where you can explore, build, mine, and survive in a vast, blocky world. Use your creativity to build, discover hidden resources, and face exciting challenges, alone or with friends.",
+    "platform": "PC, Console, Mobile",
+    "players": "Single / Multiplayer",
+    "release": "Nov 18, 2011",
+    "website": "https://www.minecraft.net",
+    "image": "images/Minecraft.jpg",
+
+    "features": [
+      "Endless world exploration",
+      "Build and create anything you imagine",
+      "Survive against mobs and challenges",
+      "Play with friends in multiplayer mode",
+      "Regular updates with new content"
+    ],
+    "why": "Minecraft isn't just a game, it's a creative adventure. Whether you love building, exploring, or surviving, there's always something new to discover!"
+  },
+  "gta5": {
+    "title": "GTA V",
+    "tagline": "Explore a huge open world.",
+    "category": "Action",
+    "description": "Grand Theft Auto V is an open-world action game set in the sprawling city of Los Santos. Switch between three playable characters, complete story missions, and explore a huge world full of activities.",
+    "platform": "PC, Console",
+    "players": "Single / Online",
+    "release": "Sep 17, 2013",
+    "website": "https://www.rockstargames.com/gta-v",
+    "image": "images/gta.jpg",
+    
+    "features": [
+      "Huge open world to explore",
+      "Three playable characters",
+      "GTA Online multiplayer",
+      "Realistic driving and vehicles",
+      "Missions, heists and side activities"
+    ],
+    "why": "A massive, detailed world with endless things to do, whether you follow the story or just cause your own chaos."
+  },
+  "freefire": {
+    "title": "Free Fire",
+    "tagline": "Fight to become the last survivor.",
+    "category": "Battle Royale",
+    "description": "Free Fire is a fast-paced battle royale game where you are dropped onto an island, loot weapons, and fight to be the last player or squad standing. Matches are short and action-packed.",
+    "platform": "Mobile",
+    "players": "Multiplayer",
+    "release": "Aug 2017",
+    "website": "https://ff.garena.com",
+    "image": "images/freefire.jpg",
+    
+    "features": [
+      "Quick 10-minute battle royale matches",
+      "Solo, duo and squad modes",
+      "Unique characters with special abilities",
+      "Wide range of weapons and vehicles",
+      "Free to play"
+    ],
+    "why": "Short matches and intense action make it easy to jump in and play anytime, alone or with your squad."
+  },
+  "efootball": {
+    "title": "eFootball",
+    "tagline": "Play real football, your way.",
+    "category": "Sports",
+    "description": "eFootball is a football simulation game that brings realistic matches, licensed teams and players, and online competition. Build your dream squad and take on players from around the world.",
+    "platform": "PC, Console, Mobile",
+    "players": "Single / Multiplayer",
+    "release": "Sep 30, 2021",
+    "website": "https://www.konami.com/efootball",
+    "image": "images/efootball.jpg",
+
+  
+    "features": [
+      "Realistic football gameplay",
+      "Build and manage your own team",
+      "Online matches and events",
+      "Licensed clubs and players",
+      "Free to play"
+    ],
+    "why": "If you love football, eFootball lets you experience the match yourself and compete against players worldwide."
+  },
+  "rocket-league": {
+    "title": "Rocket League",
+    "tagline": "Soccer meets cars. Drive, jump, and score!",
+    "category": "Sports / Racing",
+    "description": "Rocket League is a unique sports game that combines football with rocket-powered cars. Drive across the arena, perform amazing aerial tricks, score incredible goals, and compete against players from around the world.",
+    "platform": "PC, PlayStation, Xbox, Nintendo Switch",
+    "players": "Single / Multiplayer",
+    "release": "Jul 7, 2015",
+    "website": "https://www.rocketleague.com/",
+    "image": "images/rocket.jpg",
+
+    "features": [
+        "Fast-paced car football gameplay",
+        "Customize your cars",
+        "Online multiplayer matches",
+        "Amazing aerial tricks and shots",
+        "Free to play"
+    ],
+    "why": "If you love football and racing, Rocket League gives you an exciting experience where you can drive rocket-powered cars, score amazing goals, and challenge players worldwide."
+  },
+  "fortnite": {
+    "title": "Fortnite",
+    "tagline": "Build, battle, and be the last one standing!",
+    "category": "Battle Royale / Action",
+    "description": "Fortnite is a popular online battle royale game where players fight to be the last one standing. Collect weapons, build structures, explore the island, complete missions, and compete against players from around the world.",
+    "platform": "PC, PlayStation, Xbox, Nintendo Switch, Android",
+    "players": "Single / Multiplayer",
+    "release": "Jul 25, 2017",
+    "website": "https://www.fortnite.com/",
+    "image": "images/fortnite.jpg",
+
+    "features": [
+        "Exciting Battle Royale gameplay",
+        "Build structures to protect yourself",
+        "Customize characters with unique skins",
+        "Play with friends in online multiplayer",
+        "Regular updates and special events"
+    ],
+    "why": "If you love action, survival, and competition, Fortnite gives you an exciting experience where you can explore, build, fight enemies, and try to become the last player standing."
+  },
+  "pubg": {
+    "title": "PUBG: Battlegrounds",
+    "tagline": "Survive, fight, and be the last one standing!",
+    "category": "Battle Royale / Shooter",
+    "description": "PUBG: Battlegrounds is an exciting online battle royale game where players parachute onto a large island, collect weapons and equipment, and fight against other players to survive. Explore different maps, use vehicles, create strategies, and compete to become the last player or team standing.",
+    "platform": "PC, PlayStation, Xbox",
+    "players": "Single / Multiplayer",
+    "release": "Dec 20, 2017",
+    "website": "https://pubg.com/",
+    "image": "images/pubg.jpg",
+
+    "features": [
+        "Realistic Battle Royale gameplay",
+        "Explore large maps and different locations",
+        "Collect weapons, armor, and equipment",
+        "Drive vehicles across the battlefield",
+        "Play with friends in online multiplayer",
+        "Different maps and exciting game modes"
+    ],
+    "why": "If you love action, survival, and realistic shooting games, PUBG offers an exciting experience where you can explore huge maps, collect powerful weapons, fight enemies, work with your teammates, and try to become the last one standing."
+  },
+  "fc-mobile": {
+    "title": "EA SPORTS FC Mobile 26",
+    "tagline": "Build your ultimate team and play like a champion!",
+    "category": "Sports / Football",
+    "description": "EA SPORTS FC Mobile 26 is an exciting football game where you can build your dream team, collect legendary players, compete in football matches, and challenge players from around the world. Enjoy realistic football gameplay, amazing stadiums, exciting events, and competitive online modes.",
+    "platform": "Android, iOS",
+    "players": "Single / Multiplayer",
+    "release": "2025",
+    "website": "https://www.ea.com/games/ea-sports-fc/fc-mobile",
+    "image": "images/fc-mobile.jpg",
+
+    "features": [
+        "Build your ultimate football team",
+        "Collect legendary football players",
+        "Play realistic football matches",
+        "Compete against players from around the world",
+        "Participate in exciting football events",
+        "Upgrade players and improve your squad",
+        "Enjoy different competitive game modes"
+    ],
+    "why": "If you love football and exciting competitions, FC Mobile 26 offers an amazing experience where you can build your dream squad, collect your favorite players, compete in challenging matches, improve your team, and become a football champion."
+  }
+}
